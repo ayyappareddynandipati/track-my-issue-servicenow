@@ -1,6 +1,8 @@
 # Track My Issue
 
-A practice IT helpdesk for a university campus, built on ServiceNow as a team mini project.
+A campus IT helpdesk built on ServiceNow ITSM, from incident to resolution. Student team project.
+
+**Full project report:** [TrackMyIssue.pdf](TrackMyIssue.pdf)
 
 ![Task board with college IT issues in To Do, Doing and Done lanes](docs/screenshots/visual-task-board.png)
 
@@ -18,9 +20,9 @@ This project records each issue in ServiceNow, assigns it to a person and tracks
 - **Problems:** record the root cause behind repeated incidents.
 - **Changes:** plan, approve, carry out and close a fix.
 - **Reports:** charts such as issues grouped by assignee.
+- **IT Helpdesk Overview dashboard:** shows charts such as incidents by technician, open problems and pending change requests in one place.
 - **Visual Task Boards:** cards that move between lanes.
-
-The project report also describes an "IT Helpdesk Overview" dashboard and a Virtual Agent chatbot. It has no screenshots of these two parts.
+- **Virtual Agent:** a chatbot to raise an issue, check a ticket's status and get basic troubleshooting advice.
 
 ![Donut chart and table of University IT Issues grouped by assignee](docs/screenshots/report-incidents-by-assignee.png)
 
@@ -52,6 +54,7 @@ There is no code to run. The project was set up inside ServiceNow, so you rebuil
 - This is a student project with sample data. No university uses it.
 - The ServiceNow update set is not in this repo, so the setup can't be imported.
 - The report explains the main ideas and shows screenshots, but it does not list every setting.
+- The report has no screenshots of the IT Helpdesk Overview dashboard or the Virtual Agent.
 
 ## Team
 
@@ -67,7 +70,7 @@ There is no code to run. The project was set up inside ServiceNow, so you rebuil
 
 ## Author
 
-Ayyappa Reddy Nandipati: [LinkedIn](https://www.linkedin.com/in/ayyappareddynandipati) · [Portfolio](https://ayyappareddy.vercel.app)
+Ayyappa Reddy Nandipati, ServiceNow CSA & CAD: [LinkedIn](https://www.linkedin.com/in/ayyappareddynandipati) · [Portfolio](https://ayyappareddy.vercel.app)
 
 ## License
 
